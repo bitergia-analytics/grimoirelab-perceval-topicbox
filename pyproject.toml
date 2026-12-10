@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "perceval-topicbox"
-version = "0.2.11-rc.2"
+version = "0.2.11"
 description = "Perceval backend for Topicbox"
 authors = [
     "Bitergia Developers"
